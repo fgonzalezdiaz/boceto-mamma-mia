@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mamma Mia · Cala Ratjada</title>
+<meta name="claude:search" content="Boceto de la portada de un restaurante italiano frente al puerto, en tonos oscuros mediterráneos. Cuenta la historia del restaurante con fotos, platos estrella, reseñas y ubicación, con animaciones al hacer scroll y paso del día a la noche. Página de inicio de una web de restaurante.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0F1B22">
+<link rel="preload" href="fonts/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<a href="#main" class="btn btn-res" style="position:absolute;left:-9999px" onfocus="this.style.left='16px';this.style.top='80px';this.style.zIndex=99">Saltar al contenido</a>
+<header class="hdr" >
+  <a class="marca" href="index.html" aria-label="Mamma Mia, inicio"><img src="img/logo-simbolo.png" alt="" width="34" height="35"><span>Mamma Mia</span></a>
+  <nav class="nav" aria-label="Principal">
+    <a href="index.html" aria-current="page">Inicio</a>
+    <a href="carta.html">La carta</a>
+    <a href="reservas.html">Reservas</a>
+  </nav>
+  <div class="der">
+    <div class="idi" role="group" aria-label="Idioma">
+      <button type="button" data-l="es" aria-pressed="true">ES</button><button type="button" data-l="en" aria-pressed="false">EN</button><button type="button" data-l="de" aria-pressed="false">DE</button><button type="button" data-l="ca" aria-pressed="false">CA</button>
+    </div>
+    <a class="btn btn-res" href="reservas.html">Reservar</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="titulo">
+  <img class="hero-img" src="img/hero-noche.jpg" alt="La terraza de noche, bajo las sombrillas, con el puerto iluminado al fondo" fetchpriority="high">
+  <div class="wrap">
+    <p class="lugar">Cala Ratjada · Mallorca</p>
+    <h1 id="titulo" class="nombre"><span class="l"><span><span class="tri"><span class="v">Ma</span><span class="b">m</span><span class="r">ma</span></span> <em class="it">Mia</em></span></span></h1>
+    <p class="lema">Famiglia, mare e cucina italiana.</p>
+    <div class="btns"><a class="btn-mapa" data-mapa href="https://www.google.com/maps/dir/?api=1&amp;destination=Mamma%20Mia%2C%20Passeig%20Colom%2010%2C%20Cala%20Ratjada" aria-label="Cómo llegar al restaurante" title="Cómo llegar"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 2.5c-3.9 0-7 3-7 6.9 0 5.1 7 12.1 7 12.1s7-7 7-12.1c0-3.9-3.1-6.9-7-6.9z" fill="currentColor"/><circle cx="12" cy="9.4" r="2.6" fill="#0F1B22"/></svg></a><a class="btn btn-res" href="reservas.html">Reservar mesa</a><a class="btn btn-lin" href="carta.html">Ver la carta</a></div>
+  </div>
+  <span class="scroll-ind" aria-hidden="true">Baja y descubre</span>
+</section>
+
+<section class="band" aria-labelledby="t-val">
+  <div class="wrap">
+    <p class="etq etq-it">Benvenuti</p>
+    <h2 id="t-val" class="intro" data-r>Una mesa sobre el puerto, cocina italiana con productos frescos y una familia que la sirve desde hace más de veinte años.</h2>
+    <div class="valores">
+      <div class="valor"><div class="linea"></div><b>Ubicación</b><span>paseo marítimo de Cala Ratjada</span></div>
+      <div class="valor"><div class="linea"></div><b>Cocina</b><span>italiana con producto fresco</span></div>
+      <div class="valor"><div class="linea"></div><b>Familia</b><span>dos hermanos al frente</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band dia" aria-labelledby="t-fam">
+  <div class="wrap dos">
+    <div class="hueco" data-r><p>Aquí irá la foto de los dos hermanos fundadores<small>Pendiente: foto original y su consentimiento</small></p></div>
+    <div data-r>
+      <p class="etq etq-it">La famiglia</p>
+      <h2 id="t-fam">Dos hermanos, una misma receta.</h2>
+      <p style="margin-top:1.4rem">Mamma Mia es un restaurante familiar. Llevamos más de veinte años cocinando a la italiana en Cala Ratjada, con producto fresco. <strong class="subr">Pasta fresca, pizza casera y pescado del día.</strong></p>
+      <p>Si nos preguntas por un plato, te diremos dos: la lubina a la sal y el Chateaubriand.</p>
+      <p class="firma">Buon appetito!</p>
+      <div class="cifras">
+        <div class="cifra"><b>+20 años</b><span>preparando la mejor cocina italiana.</span></div>
+        <div class="cifra"><b>4,3</b><span class="estrellas" role="img" aria-label="4,3 de 5 estrellas">★★★★☆</span><span>1.884 reseñas en Google</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="t-pla">
+  <div class="wrap">
+    <p class="etq etq-it">Dalla cucina</p>
+    <h2 id="t-pla" data-r>Los imprescindibles de la casa</h2>
+    <div class="platos">
+      <article class="plato">
+        <div class="foto"><img src="img/plato-pescado.jpg" alt="Lubina a la sal flambeada en la mesa, en la terraza" loading="lazy"></div>
+        <div data-r><span class="num">Il pesce</span><h3>Pescado a la sal</h3><p style="margin-top:1rem">Pescado del día en costra de sal, flambeado en la mesa.</p><p class="precio">Dorada a la sal · 27,90 €</p></div>
+      </article>
+      <article class="plato">
+        <div class="foto"><img src="img/plato-chateaubriand.jpg" alt="Solomillo grueso a la plancha con verduras asadas" loading="lazy"></div>
+        <div data-r><span class="num">La carne</span><h3>Chateaubriand</h3><p style="margin-top:1rem">El corte central del solomillo, para dos.</p><p class="precio">Chateaubriand para dos · 66,50 €</p></div>
+      </article>
+      <article class="plato">
+        <div class="foto"><img src="img/plato-pasta.jpg" alt="Tagliatelle con gambas" loading="lazy"></div>
+        <div data-r><span class="num">La pasta</span><h3>Tagliatelle con gambas y espárragos</h3><p style="margin-top:1rem">Pasta fresca en salsa de gambas.</p><p class="precio">19,50 €</p><p class="nota">Foto de cliente.</p></div>
+      </article>
+      <article class="plato">
+        <div class="foto"><img src="img/plato-pizza.jpg" alt="Pizza con jamón serrano, rúcula y lascas de parmesano" loading="lazy"></div>
+        <div data-r><span class="num">La pizza</span><h3>Pizza Mamma Mia</h3><p style="margin-top:1rem">La pizza que lleva el nombre de la casa: rúcula, jamón serrano y lascas de parmesano.</p><p class="precio">17,90 €</p><p class="nota">Foto de cliente.</p></div>
+      </article>
+    </div>
+    <div class="btns" style="margin-top:3.4rem" data-r><a class="btn btn-lin" href="carta.html">Ver la carta completa</a></div>
+  </div>
+</section>
+
+<section class="ambientes" aria-label="La terraza de día, de noche y la sala">
+  <article class="amb amb-dia">
+    <img src="img/terraza-dia-09.jpg" alt="La terraza de día bajo las sombrillas, con el puerto y los barcos de fondo" loading="lazy">
+    <div class="velo"></div>
+    <div class="txt" data-r><p class="etq etq-it">Di giorno</p><h2>Sol, brisa y el puerto a tus pies.</h2><p>Comidas en la terraza, con el mar a un paso.</p></div>
+  </article>
+  <article class="amb amb-noche">
+    <img src="img/terraza-noche-04.jpg" alt="La terraza de noche, con estufas, velas en las mesas y el puerto iluminado" loading="lazy">
+    <div class="velo"></div>
+    <div class="txt" data-r><p class="etq etq-it">Di notte</p><h2>Cuando se encienden las luces.</h2><p>Cenas tranquilas con el puerto iluminado.</p></div>
+  </article>
+  <article class="amb amb-sala">
+    <img src="img/interior-05.jpg" alt="La sala interior, con la barra de piedra y las mesas con mantel blanco" loading="lazy">
+    <div class="velo"></div>
+    <div class="txt" data-r><p class="etq etq-it">All'interno</p><h2>Mesa dentro o fuera.</h2><p>La sala, con su barra de piedra, para cuando apetece estar a cubierto.</p></div>
+  </article>
+</section>
+
+<section class="band dia" aria-labelledby="t-res">
+  <div class="wrap">
+    <p class="etq etq-it">Lo dicen nuestros clientes</p>
+    <h2 id="t-res" data-r>Casi dos mil opiniones en Google</h2>
+    <div class="nota-g" data-r><b id="nota">4,3</b><div><div class="estrellas" aria-hidden="true">★★★★☆</div><span>1.884 reseñas en Google</span><br><span class="nota">Dato del 22-11-2026, se actualizará en la web final.</span></div></div>
+    <div class="resenas">
+      <figure class="resena" data-r><q>Aquí irá una reseña real de Google, elegida con el restaurante.</q><div class="linea-vacia"></div><div class="linea-vacia c"></div><figcaption class="nota">Reseña de Google · nombre de pila</figcaption></figure>
+      <figure class="resena" data-r><q>Aquí irá una reseña real de Google, elegida con el restaurante.</q><div class="linea-vacia"></div><div class="linea-vacia c"></div><figcaption class="nota">Reseña de Google · nombre de pila</figcaption></figure>
+      <figure class="resena" data-r><q>Aquí irá una reseña real de Google, elegida con el restaurante.</q><div class="linea-vacia"></div><div class="linea-vacia c"></div><figcaption class="nota">Reseña de Google · nombre de pila</figcaption></figure>
+    </div>
+    <div class="btns" style="margin-top:2.4rem"><a class="btn btn-lin" href="https://www.google.com/maps/search/?api=1&amp;query=Mamma%20Mia%20Passeig%20Colom%2010%20Cala%20Ratjada">Ver todas en Google</a></div>
+  </div>
+</section>
+
+<section class="band donde" id="donde" aria-labelledby="t-don">
+  <div class="wrap dos">
+    <div class="foto" data-r><img src="img/terraza-dia-05.jpg" alt="La terraza bajo el toldo, con el puerto de Cala Ratjada y los barcos al fondo" loading="lazy"></div>
+    <div data-r>
+      <p class="etq etq-it">Dove siamo</p>
+      <h2 id="t-don">En el paseo del puerto</h2>
+      <div class="datos">
+        <div><b>Dirección</b>Passeig Colom, 10 · 07590 Cala Ratjada</div>
+        <div><b>Horario</b>Todos los días, 11:00 a 24:00 · cocina de 12:00 a 23:00</div>
+        <div><b>Teléfono de reservas</b>+34 871 719 338</div>
+      </div>
+      <div class="btns"><a class="btn btn-lin" href="https://www.google.com/maps/search/?api=1&amp;query=Mamma%20Mia%20Passeig%20Colom%2010%20Cala%20Ratjada">Cómo llegar</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="cierre band" aria-labelledby="t-cie">
+  <hr class="filete" style="max-width:220px;margin:0 auto 3rem">
+  <h2 id="t-cie" data-r lang="it">Ti <span class="it">aspettiamo</span>.</h2>
+  <div class="btns" data-r><a class="btn btn-res" href="reservas.html">Reservar mesa</a><a class="btn btn-lin" href="carta.html">Ver la carta</a></div>
+</section>
+</main>
+<footer class="pie">
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="marca" href="index.html" style="line-height:1"><img src="img/logo-simbolo.png" alt="" width="34" height="35"><span>Mamma Mia</span></a>
+        <p style="margin-top:1rem;opacity:.8;max-width:32ch">Trattoria y pizzería italiana frente al puerto de Cala Ratjada.</p></div>
+      <div><h4>Información</h4>
+        <div class="pie-btns"><a class="pill" href="index.html#donde">Dónde estamos</a><a class="pill" href="index.html#donde">Horario</a><a class="pill" href="index.html#donde">Contacto</a></div>
+        <div class="redes"><a class="red" href="https://www.instagram.com/mammamia_calaratjada/" aria-label="Instagram de Mamma Mia" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg></a><a class="red" href="https://www.facebook.com/mammamiacalaratjada" aria-label="Facebook de Mamma Mia" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg></a></div>
+      </div>
+    </div>
+    <div class="bajo">
+      <span><a href="#" data-pend="Los textos legales se redactarán a medida para la web final.">Aviso legal</a> · <a href="#" data-pend="Los textos legales se redactarán a medida para la web final.">Privacidad</a> · <a href="#" data-pend="La web final solo usará cookies con consentimiento real.">Cookies</a></span>
+      <span class="boceto">Boceto de diseño · no es la web oficial</span>
+    </div>
+  </div>
+</footer>
+<div class="barra"><a class="btn btn-res" href="reservas.html">Reservar mesa</a><a class="btn btn-lin" href="tel:+34871719338" aria-label="Llamar al +34 871 719 338">Llamar</a></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
