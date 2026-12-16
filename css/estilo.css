@@ -307,3 +307,5 @@ html{scroll-behavior:smooth}
 .hero .btns .btn{white-space:nowrap;flex:0 1 auto;min-width:0;padding:0 clamp(.75rem,3.2vw,1.6rem);font-size:clamp(.8rem,3.5vw,1rem);min-height:50px}
 .hero .btns .btn-mapa{width:50px;height:50px}
 .hero-hor{margin:1.1rem 0 0;font-size:.95rem;color:var(--crema);opacity:.88;letter-spacing:.01em}
+/* ambientes: etiqueta (Di giorno, Di notte, All'interno) en caja de alto contraste */
+.amb .txt .etq{display:inline-flex;width:auto;padding:.55rem 1.2rem .6rem 1rem;background:rgba(10,19,24,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(200,164,106,.5);border-radius:999px;color:var(--oro);box-shadow:0 8px 24px rgba(0,0,0,.35)}
