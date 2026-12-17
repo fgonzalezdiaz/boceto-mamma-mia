@@ -18,8 +18,12 @@ const avisar=m=>{if(!toast)return;toast.textContent=m;toast.classList.add('on');
 /* ---------- IDIOMA ---------- */
 const LANGS=['es','en','de','fr','ca'];
 const I=window.I18N||{T:{},UI:{}};
-let lang=(()=>{const q=new URLSearchParams(location.search).get('lang');if(LANGS.includes(q))return q;
-  try{const g=localStorage.getItem('mm-lang');if(LANGS.includes(g))return g}catch(e){}return 'es'})();
+const guardado=()=>{try{const g=localStorage.getItem('mm-lang');return LANGS.includes(g)?g:null}catch(e){return null}};
+let lang=(()=>{const q=new URLSearchParams(location.search).get('lang');
+  /* al volver con el botón atrás manda el último idioma elegido, no el de la URL antigua */
+  const nav=((performance.getEntriesByType&&performance.getEntriesByType('navigation')[0])||{}).type;
+  if(nav==='back_forward'&&guardado())return guardado();
+  if(LANGS.includes(q))return q;return guardado()||'es'})();
 const ui=k=>(I.UI[lang]||I.UI.es||{})[k];
 const tr=t=>lang==='es'?t:((I.T[lang]||{})[t]??t);
 const SALTA='script,style,#carta,#cats,#pers,#dias,#horas,#ok-dl,#err,#toast,.leyenda,[lang=it]';
@@ -36,12 +40,13 @@ const ponIdioma=l=>{lang=l;document.documentElement.lang=l;
   attrs.forEach(([el,k,v])=>el.setAttribute(k,tr(v)));
   document.title=tr(tituloOrig);
   $$('.idi button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false'));
-  $$('a[href$=".html"],a[href*=".html#"]').forEach(a=>{const u=a.getAttribute('href').replace(/\?lang=\w+/,'');
+  $$('a[href*=".html"]:not([href^="http"])').forEach(a=>{const u=a.getAttribute('href').replace(/\?lang=\w+/,'');
     const [f,h]=u.split('#');a.setAttribute('href',l==='es'?u:`${f}?lang=${l}${h?'#'+h:''}`)});
   pintores.forEach(f=>f());
   try{localStorage.setItem('mm-lang',l)}catch(e){}
   if(new URLSearchParams(location.search).has('lang'))history.replaceState(null,'',location.pathname+(l==='es'?'':'?lang='+l)+location.hash)};
 $$('.idi button').forEach(b=>b.addEventListener('click',()=>ponIdioma(b.dataset.l)));
+addEventListener('pageshow',e=>{const g=guardado();if(e.persisted&&g&&g!==lang)ponIdioma(g)});
 /* cómo llegar: Apple Maps en iPhone, iPad y Mac; Google Maps en el resto */
 const esApple=/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
 if(esApple)$$('[data-mapa]').forEach(a=>a.href='https://maps.apple.com/?daddr=Passeig%20Col%C3%B3n%2010%2C%2007590%20Capdepera&q=Mamma%20Mia');
