@@ -56,9 +56,8 @@ if(cont&&window.CARTA){
   const pintaCarta=()=>{
     const D=(window.CARTA_I18N&&CARTA_I18N[lang])||{carta:CARTA};const C=D.carta;
     cont.innerHTML=C.map(c=>{
-      const n=c.p?c.p.length:c.g.reduce((a,g)=>a+g[1].length,0);
       const cuerpo=c.p?`<ul class="platos-l">${c.p.map(li).join('')}</ul>`:c.g.map(g=>`${g[0]?`<p class="sub">${esc(g[0])}</p>`:''}<ul class="platos-l">${g[1].map(li).join('')}</ul>`).join('');
-      return `<section class="cat" id="${c.id}" aria-labelledby="h-${c.id}"><h2 id="h-${c.id}">${esc(c.t)} <small>${n} ${esc(ui('platos'))}</small></h2>${c.n?`<p class="cat-nota">${esc(c.n)}</p>`:''}${cuerpo}</section>`;
+      return `<section class="cat" id="${c.id}" aria-labelledby="h-${c.id}"><h2 id="h-${c.id}">${esc(c.t)}</h2>${c.n?`<p class="cat-nota">${esc(c.n)}</p>`:''}${cuerpo}</section>`;
     }).join('');
     nav.innerHTML=C.map(c=>`<a href="#${c.id}">${esc(c.t)}</a>`).join('');
     if(D.alergenos){$('#al-t').textContent=D.alergenos.t;$('#al-info').textContent=D.alergenos.info;
